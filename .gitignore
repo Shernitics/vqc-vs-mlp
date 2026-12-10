@@ -1,0 +1,22 @@
+# Editors
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large or temporary outputs (commit final figures and result tables, not raw dumps)
+results/tmp/
+*.pkl
+*.npz

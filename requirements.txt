@@ -1,0 +1,6 @@
+# Pin exact versions after the first working install: pip freeze > requirements.txt
+qiskit
+qiskit-aer
+scikit-learn
+numpy
+matplotlib
